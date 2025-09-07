@@ -1,0 +1,90 @@
+{
+  "selected_model": "RandomForest",
+  "results": {
+    "LogisticRegression": {
+      "classification_report": {
+        "0": {
+          "precision": 0.673469387755102,
+          "recall": 0.9041095890410958,
+          "f1-score": 0.7719298245614035,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.36363636363636365,
+          "recall": 0.1111111111111111,
+          "f1-score": 0.1702127659574468,
+          "support": 36.0
+        },
+        "accuracy": 0.6422018348623854,
+        "macro avg": {
+          "precision": 0.5185528756957328,
+          "recall": 0.5076103500761034,
+          "f1-score": 0.47107129525942515,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.5711392146516655,
+          "recall": 0.6422018348623854,
+          "f1-score": 0.573197585022482,
+          "support": 109.0
+        }
+      },
+      "roc_auc": 0.5970319634703195,
+      "confusion_matrix": [
+        [
+          66,
+          7
+        ],
+        [
+          32,
+          4
+        ]
+      ]
+    },
+    "RandomForest": {
+      "classification_report": {
+        "0": {
+          "precision": 0.7125,
+          "recall": 0.7808219178082192,
+          "f1-score": 0.7450980392156863,
+          "support": 73.0
+        },
+        "1": {
+          "precision": 0.4482758620689655,
+          "recall": 0.3611111111111111,
+          "f1-score": 0.4,
+          "support": 36.0
+        },
+        "accuracy": 0.6422018348623854,
+        "macro avg": {
+          "precision": 0.5803879310344828,
+          "recall": 0.5709665144596652,
+          "f1-score": 0.5725490196078431,
+          "support": 109.0
+        },
+        "weighted avg": {
+          "precision": 0.6252333122429612,
+          "recall": 0.6422018348623854,
+          "f1-score": 0.6311207051627991,
+          "support": 109.0
+        }
+      },
+      "roc_auc": 0.6858828006088279,
+      "confusion_matrix": [
+        [
+          57,
+          16
+        ],
+        [
+          23,
+          13
+        ]
+      ]
+    }
+  },
+  "feature_importances": {
+    "I beta-HCG(mIU/mL)": 0.28063975306496136,
+    "II beta-HCG(mIU/mL)": 0.17979249785461607,
+    "AMH(ng/mL)": 0.5395677490804226
+  }
+}
